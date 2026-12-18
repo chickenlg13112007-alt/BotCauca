@@ -1,0 +1,12 @@
+{
+  "name": "mcbot",
+  "version": "1.1.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node 2.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-pathfinder": "^2.4.5"
+  }
+}
